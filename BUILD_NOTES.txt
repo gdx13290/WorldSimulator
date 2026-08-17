@@ -1,0 +1,6 @@
+V14.1 Build Notes
+- Windows CI uses windows-latest.
+- Python 3.12.
+- PyInstaller folder and onefile specs included.
+- No Pillow dependency is required by the source app.
+- GitHub Actions workflow: .github/workflows/build-windows.yml
